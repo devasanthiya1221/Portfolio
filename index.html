@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Personal Potfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      row-gap:60px;
+      font-size: large;
+    }
+
+    .card {
+      background: #ebe5e8;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px white;
+      padding: 20px;
+      transition: transform 0.3s;
+      margin-bottom: 40px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #0077b6;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+      section#contact{
+      position: relative;
+      height: 100vh;
+       justify-content: center;
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+      gap:15px;
+    }
+    .im{
+      position: absolute;
+      margin-top: 30px;
+      display: flex;
+      align-items: center;
+      gap:10px;
+     
+    }
+
+    .ma{
+      position: absolute;
+      margin-top: 80px;
+      text-align: center;
+      margin-right: 80px;
+       display: flex;
+      align-items: center;
+      gap:10px;
+     
+    }
+    .is{
+       position: absolute;
+      margin-top: 140px;
+      text-align: center;
+      margin-left: 20px;
+       display: flex;
+      align-items: center;
+      gap:10px;
+     
+      
+    }
+    .contact a{
+        color: white;
+        text-decoration: none;
+    }
+    #api{
+      color:rgb(251, 249, 249);
+    }
+    #contact{
+      
+color:rgb(239, 233, 233);
+
+    }
+
+</style>
+
+<body>
+
+    <!-- header design -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio.<span class="animate" style="--i:1;"></span></a>
+
+        <div class="bx bx-menu" id="menu-icon"><span class="animate" style="--i:2;"></span></div>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+
+            <span class="active-nav"></span>
+            <span class="animate" style="--i:2;"></span>
+        </nav>
+    </header>
+
+    <!-- home section design -->
+    <section class="home show-animate" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span class="jumping-text">Devasanthiya k</span><span class="animate" style="--i:2;"></span></h1>
+            <div class="text-animate">
+                <h3>Mern Stack Developer</h3>
+                <span class="animate" style="--i:3;"></span>
+            </div>
+            <p>A Computer Science and Engineering student passionate about software development, AI, and real-time collaborative solutions. I love building innovative applications and exploring modern web technologies like React.
+
+                <span class="animate" style="--i:4;"></span>
+            </p>
+
+            <div class="btn-box">
+                <a href="#" class="btn">Hire Me</a>
+                <a href="#" class="btn">Let's Talk</a>
+                <span class="animate" style="--i:5;"></span>
+            </div>
+        </div>
+
+        <div class="home-sci">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-gmail'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+            <span class="animate" style="--i:6;"></span>
+        </div>
+
+        <div class="home-imgHover"></div>
+        <span class="animate home-img" style="--i:7;"></span>
+    </section>
+
+    <!-- about section design -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span><span class="animate scroll" style="--i:1;"></span></h2>
+
+        <div class="about-img">
+            <img src="pic/12.jpg" alt="">
+            <span class="circle-spin"></span>
+            <span class="animate scroll" style="--i:2;"></span>
+        </div>
+
+        <div class="about-content">
+            <h3>Hi there! Glad to see you here.<span class="animate scroll" style="--i:3;"></span></h3>
+            <p>
+      I have hands-on experience with Java, Python, React, and full-stack development. I’ve also worked on a real-time collaboration tool project that allowed multiple users to collaborate on documents with live updates.
+<br><br>
+       I’ve presented papers on AI in IoT and Green Computing and completed certifications in Full Stack Web Development and AI & Data Science. I aim to grow as a software engineer and contribute to innovative projects.
+                <span class="animate scroll" style="--i:4;"></span>
+            </p>
+
+            
+        </div>
+    </section>
+
+    <!-- education section design -->
+    <section class="education" id="education">
+        <h2 class="heading">My <span>Journey</span><span class="animate scroll" style="--i:1;"></span></h2>
+
+        <div class="education-row">
+            <div class="education-column">
+                <h3 class="title">Education<span class="animate scroll" style="--i:2;"></span></h3>
+
+                <div class="education-box">
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2022 - 2026</div>
+                            <h3>BE-CSE -UNIVERSITY</h3>
+                            <p>Shree Venkateshwara hi-tech Engineering College with 9.36 CGPA</p>
+                        </div>
+                    </div>
+
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2021-2022</div>
+                            <h3>HSC-MATRICULATION</h3>
+                            <p>Adharsh Vidhyalaya Matric hr.sec school with 75%</p>
+                        </div>
+                    </div>
+
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2019 - 2020</div>
+                            <h3>SSLC - MATRICULATION</h3>
+                            <p>Adharsh Vidhyalaya Matric hr.sec school with 85.5%</p>
+                        </div>
+                    </div>
+
+                        </div>
+                 
+
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+<section id="skills">
+   <h2 style="font-size: large;">Courses & Certifications</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Full Stack Web Development</h3>
+      <p>Built complete web applications with frontend & backend integration.</p>
+    </div>
+     <div class="card">
+      <h3>Python</h3>
+      <p>Scripting, automation, and basic AI & Data Science applications.</p>
+    </div>
+    <div class="card">
+      <h3>Web Technologies</h3>
+      <p>HTML, CSS, JavaScript, React with modern responsive UI design.</p>
+    </div>
+    <div class="card">
+      <h3>Backend & Database</h3>
+      <p>Node.js, MongoDB, MySQL, and API development.</p>
+    </div>
+  
+  </div>
+  <gap></gap>
+  <div class="card-container">
+    
+    <div class="card">
+      <h3>AI Tools & Data Science</h3>
+      <p>Learned basics of AI, ML, and data analysis techniques.</p>
+    </div>
+    <div class="card">
+      <h3>AI in IoT – Paper Presentation</h3>
+      <p>Explored integrating AI concepts with IoT devices for innovation.</p>
+    </div>
+    <div class="card">
+      <h3>Green Computing – Paper Presentation</h3>
+      <p>Presented energy-efficient computing solutions for sustainable tech.</p>
+    </div>
+    <div class="card">
+      <h3>Projects</h3>
+  
+    <h3>Real-Time Collaboration Tool</h3>
+    <p>A mobile app enabling multiple users to collaborate on documents and share updates in real time.</p>
+    <p><b>Technologies:</b> React Native, Node.js, MongoDB, WebSockets</p>
+  </div>
+
+
+    <!-- contact section design -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span><span class="animate scroll" style="--i:1;"></span></h2>
+
+        <form action="#">
+               <div class="im"
+     
+   data-type="img" data-png="https://cdn-icons-png.flaticon.com/512/732/732200.png" data-id="732200" data-premium="">									
+
+
+    <img src="   https://cdn-icons-png.flaticon.com/512/732/732200.png " width="35" height="35"  class="img-small">
+
+<span><a href="devasanthiya707@gmail.com" id="api">devasanthiya707@gmail.com</a></span>
+
+
+</div>
+<div class="ma " data-type="img" data-png="https://cdn-icons-png.flaticon.com/512/126/126341.png" data-premium="0" data-id="126341">
+
+                  <img src="https://cdn-icons-png.flaticon.com/512/126/126341.png" width="35" height="35" alt="Telephone free icon" title="Telephone free icon">
+        <span>+916381810870</span></div>
+
+        <div class="is"
+     
+    data-type="img" data-png="https://cdn-icons-png.flaticon.com/512/254/254394.png" data-id="254394" data-premium="">									
+
+
+    <img src="   https://cdn-icons-png.flaticon.com/512/254/254394.png " width="35" height="35" alt="" title="" class="img-small">
+
+<span><a href="https://www.linkedin.com/in/devasanthiya-k-606b7736a" target="_blank"id="api">https://www.linkedin.com/in/devasanthiya-k-606b7736a</a></span>
+
+
+</div>
+
+
+               
+            </div>
+
+           
+
+                <span class="animate scroll" style="--i:7;"></span>
+            </div>
+
+           
+            </div>
+        </form>
+    </section>
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
